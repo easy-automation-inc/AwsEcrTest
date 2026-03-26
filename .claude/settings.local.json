@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(aws sts:*)",
+      "Bash(brew list:*)",
+      "Bash(docker --version)",
+      "Bash(brew install:*)"
+    ]
+  }
+}
